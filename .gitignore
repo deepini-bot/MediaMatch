@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+*.egg-info/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# data is downloaded from Kaggle, not committed
+data/raw/*
+!data/raw/.gitkeep
+
+# keep the small result files (README / resume evidence), ignore bulky or temp ones
+artifacts/_tmp/
+artifacts/notebook_*/
+artifacts_ci/

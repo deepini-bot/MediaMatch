@@ -1,0 +1,13 @@
+{
+  "n_train_rows": 9360,
+  "n_test_rows": 18553,
+  "positive_rate_test": 0.49156470651646633,
+  "auc": 0.7658980069037218,
+  "f1": 0.7178279673234023,
+  "accuracy": 0.6835013205411524,
+  "logloss": 0.6011387005687724,
+  "decision_threshold": 0.31999999999999995,
+  "baseline_auc_item_pos_rate": 0.7197014702955842,
+  "baseline_auc_user_plus_item_rate": 0.7495768517950234,
+  "best_iteration": 600
+}

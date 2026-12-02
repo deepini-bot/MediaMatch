@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mediamatch"
+version = "0.1.0"
+description = "Personalized content recommendation and audience engagement prediction"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy", "pandas", "scipy", "scikit-learn", "lightgbm", "pyspark", "pyarrow", "matplotlib",
+]
+
+[project.optional-dependencies]
+api = ["fastapi", "uvicorn", "httpx"]
+dev = ["pytest", "jupyter", "ipykernel", "nbformat"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

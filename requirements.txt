@@ -1,0 +1,15 @@
+numpy
+pandas>=2.2
+scipy
+scikit-learn
+lightgbm
+pyspark>=3.5
+pyarrow
+matplotlib
+fastapi
+uvicorn
+httpx
+pytest
+jupyter
+ipykernel
+nbformat

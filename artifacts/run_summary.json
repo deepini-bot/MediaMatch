@@ -1,0 +1,24 @@
+{
+  "n_ratings_raw": 100000,
+  "n_ratings_used": 94443,
+  "n_users": 917,
+  "n_items": 937,
+  "sparsity": 0.9225701180942449,
+  "n_train": 66530,
+  "n_val": 9360,
+  "n_test": 18553,
+  "synthetic": false,
+  "als_train_seconds": 17.49,
+  "als_positive_interactions": 39530,
+  "content_weight": 0.25,
+  "debias_lambda": 0.1,
+  "timings_seconds": {
+    "load + clean + split": 0.33,
+    "spark sql eda": 30.74,
+    "fit popularity / content / ALS": 18.35,
+    "tune hybrid weight + debias lambda (validation)": 0.81,
+    "test evaluation": 0.89,
+    "engagement model": 6.0
+  },
+  "total_seconds": 62.0
+}
